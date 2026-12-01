@@ -14,6 +14,14 @@ node main.ts
 
 Writes `/output/entry.txt` (UTF-8, one sentence, 155 characters). Node 22 stdlib only; deterministic; no network.
 
+## Why this line works
+
+The opinion is specific enough to argue about: soup demoted from meal to "hot water with ambition", while the bread — the quiet sidekick on every dinner table — gets promoted to the one doing the real work. The joke follows the classic shape: a rule everyone accepts (soup counts as dinner), a literal violation (it is just flavoured hot water), and a flat consequence (your guests' patience boils away while the bread carries the meal). Nothing is explained; the sentence just states the heresy as fact and lets the table argue.
+
+## Judging
+
+The entry is judged pairwise by the house judge: one line against another, ranked on which is most likely to start an argument over dinner. Five places share the $2 pool.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=yd8r37m9)</sub>
